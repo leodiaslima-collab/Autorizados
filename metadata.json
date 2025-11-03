@@ -1,0 +1,8 @@
+{
+  "name": "Autorizados a retirar - EMEI Esperança",
+  "description": "A web application to view and manage the list of people authorized to pick up students from school, organized by class.",
+  "requestFramePermissions": [],
+  "allowedOrigins": [
+    "https://storage.googleapis.com"
+  ]
+}
